@@ -1,0 +1,365 @@
+
+#menu-table {
+    display: table;
+    background: rgb(34 34 34 / 94%);
+    width: 100%;
+    border-radius: 8px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    margin: 50px, 0;
+}
+#menu-table ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+}
+
+#menu-table ul li {
+    font-size: 14px;
+    position: relative;
+    display: inline-block;
+}
+
+#menu-table ul li a {
+    padding: 10px;
+    color: #8e8c8c;
+    transition: background-color 0.3s ease;
+    display: block;
+    border-radius: 4px;
+}
+#menu-table .dropdownContain {
+    display: none;
+    position: absolute;
+    z-index: 2;
+    left: 50%;
+    transform: translateX(-50%);
+    top: 100%;
+}
+
+#menu-table .dropOut {
+    background: white;
+    position: absolute;
+    top: 0;
+    left: 0;
+    transform: translateY(-100%);
+    opacity: 0;
+    border-radius: 4px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+#menu-table ul li:hover .dropdownContain {
+    display: block;
+    position: relative;
+}
+
+#menu-table .dropOut ul li {
+    padding: 10px 20px;
+    transition: background-color 0.3s ease;
+    border-radius: 4px;
+}
+
+#menu-table ul li:hover .dropOut {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+nav ul,
+nav ul li {
+    margin: 0;
+    padding: 0;
+}
+
+nav ul {
+    list-style-type: none;
+}
+
+
+ul li a {
+    color: #8e8c8c;
+    transition: background-color 0.3s ease;
+    display: block;
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    text-decoration: none;
+    background-color: #333;
+
+}
+
+
+
+
+
+
+
+@media only screen and (max-width: 700px) {
+    body {
+        width: 96%;
+    }
+}
+
+@media only screen and (max-width: 480px) {
+    nav ul {
+        display: block;
+    }
+
+    nav ul li {
+        display: block !important;
+        text-align: center;
+        float: none !important;
+        width: auto !important;
+    }
+
+    #menu-bg li {
+        margin-right: 0;
+    }
+}
+
+
+
+body {
+    font: 16px 'CANDARA', sans-serif;
+    width: 80%;
+    margin: 20px auto;
+    background-image: url('pic/laptop.png');
+    background-repeat: repeat;
+    background-attachment: fixed;
+    background-size: auto 10%;
+}
+
+
+
+section {
+    background-color: rgb(255, 255, 255);
+    border-radius: 10px;
+    padding: 18px;
+    flex: 2;
+}
+
+
+.sidebar {
+    width: 20%;
+    background-color: #eee;
+}
+
+aside {
+    flex: 1;
+    margin-left: 20px;
+
+}
+
+.sidebar ul ul {
+    padding-left: 16px;
+}
+
+.sidebar ul {
+    text-align: left;
+    padding-left: 0px;
+}
+
+
+.image-container img {
+    max-width: 100%;
+    height: auto;
+}
+
+h1 {
+    color: #fff;
+    padding: 10px;
+    text-align: left;
+    display: inline-block;
+    margin-left: 0px;
+    font-size: 36px;
+    font-weight: bold;
+    color: rgb(49, 49, 49);
+    text-shadow: 2px 2px 4px rgb(0 0 0 / 81%);
+    padding: 10px 20px;
+    border-radius: 4px;
+    background: rgb(224 224 224 / 94%);
+    border: 0.3px;
+}
+
+.content {
+    display: flex;
+    justify-content: space-between;
+    background-color: #eee;
+    padding: 20px;
+    border: 1px;
+    border-radius: 10px;    
+    display: flex;
+    flex-wrap: wrap;
+}
+footer {
+
+    background-color: #333;
+    color: #ffffff9a;
+    text-align: center;
+    padding: 20px 0;
+    clear: both;
+    font-style: italic;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-text {
+    font-size: 14px;
+}
+
+#menu-button {
+    display: none;
+}
+
+
+#myBtn {
+    display: none;
+    position: fixed;
+    bottom: 20px;
+    right: 4px;
+    background-color: rgb(34 34 34);
+    color: white;
+    border: solid;
+    border-radius: 5px;
+    padding: 10px;
+    cursor: pointer;
+}
+@media (max-width: 320px) {
+    #menu-table {
+        display: none;
+    }
+
+    #menu-button {
+        display: block;
+        font-size: 18px;
+        background-color: #333;
+        border: none;
+        border-radius: 4px;
+        padding: 10px;
+        cursor: pointer;
+        font-family: 'CANDARA', sans-serif;
+        color: white;
+    }
+    #menu-table.show-menu {
+        display: block;
+    }
+
+    .sidebar {
+        order: 2;
+    }
+
+    section {
+        order: 1;
+    }
+
+    section,
+    aside {
+        font-size: 10px;
+        flex: auto;
+    }
+
+    table {
+        width: 100%;
+        font-size: 8px;
+    }
+
+    footer {
+        font-size: 10px;
+    }
+}
+
+@media only screen and (min-width: 320px) and (max-width: 640px) {
+
+    section,
+    aside {
+        font-size: 10px;
+        
+        flex: auto;
+    }
+
+    table {
+        width: 100%;
+        font-size: 7px;
+    }
+
+    footer {
+        font-size: 10px;
+    }
+    .sidebar {
+        order: 2;
+    }
+
+    section {
+        order: 1;
+    }
+
+   
+}
+
+@media only screen and (min-width: 640px) and (max-width: 768px) {
+
+    section,
+    aside {
+        font-size: 10px;
+    }
+
+    table {
+        width: 100%;
+        font-size: 10px;
+    }
+
+    footer {
+        font-size: 10px;
+    }
+.sidebar table {
+    max-width: 100%;
+    overflow-x: auto;
+}
+.sidebar {
+    width: 20%; /* або будь-яка інша ширина, яку ви обираєте */
+    overflow-x: hidden; /* заборона горизонтальної прокрутки для бокової панелі */
+}
+
+    
+
+}
+@media only screen and (min-width: 768px) and (max-width: 1200px) {
+
+    section,
+    aside {
+        font-size: 10px;
+    }
+
+    body {
+        width: 80%;
+    }
+
+    table {
+        width: 100%;
+        font-size: 15 px;
+    }
+
+    footer {
+        font-size: 10px;
+    }
+
+}
+
+
+
+@media only screen and (min-width: 1920px) {
+    table {
+        width: 100%;
+        font-size: 20px;
+    }
+
+    footer {
+        font-size: 18px;
+    }
+}
